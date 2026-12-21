@@ -1,0 +1,9 @@
+{
+  "name": "twendenishule",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online school joining instructions, interview forms, mobile money payments, and barcode verification for Tanzania.",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
